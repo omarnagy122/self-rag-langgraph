@@ -1,0 +1,15 @@
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-community
+langchain-classic
+langgraph
+pydantic
+pypdf
+tavily-python
+tiktoken
+sentence-transformers
+chromadb
+fastapi
+uvicorn
+python-multipart
